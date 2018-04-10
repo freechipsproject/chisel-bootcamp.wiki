@@ -21,3 +21,18 @@ CodeMirror highlighting
 
 This sites a search highlighter found here [search.js](https://codemirror.net/addon/search/search.js)
 
+An intriguing example is [here](https://codemirror.net/demo/mustache.html), but it only applies to one editor.
+Perhaps it is necessary to apply.
+
+Getting all cells
+```javascript
+CELLS = Jupyter.notebook.get_cells();
+        for (var i = 0; i < CELLS.length; i++){
+          if(CELLS[i].cell_type == "code"){
+            CODE_CELL = CELLS[i];
+            break;
+          }
+        }
+```
+
+
