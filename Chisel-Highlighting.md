@@ -27,12 +27,12 @@ Perhaps it is necessary to apply.
 Getting all cells
 ```javascript
 CELLS = Jupyter.notebook.get_cells();
-        for (var i = 0; i < CELLS.length; i++){
-          if(CELLS[i].cell_type == "code"){
-            CODE_CELL = CELLS[i];
-            break;
-          }
-        }
+for (var i = 0; i < CELLS.length; i++){
+  if(CELLS[i].cell_type == "code"){
+    CODE_CELL = CELLS[i];
+    break;
+  }
+}
 ```
 
 
