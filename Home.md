@@ -1,4 +1,4 @@
-Welcome to the generator-bootcamp wiki!
+Welcome to the chisel-bootcamp wiki!
 
 [Chisel Highlighting](Chisel-Highlighting)
 
